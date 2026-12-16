@@ -130,13 +130,34 @@ footer{background:linear-gradient(#0d1636,#070c22);color:#cdd5f0}
 @media(max-width:520px){.brand{font-size:17px;gap:8px}}
 #toast{position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:#0d1636;color:#fff;padding:12px 20px;border-radius:8px;border-left:5px solid var(--amber);box-shadow:0 10px 30px #0008;font-weight:600;font-size:15px;max-width:calc(100% - 32px);opacity:0;pointer-events:none;transition:.3s;z-index:60}
 #toast.show{opacity:1;transform:translate(-50%,0)}
+
+.chair{grid-template-columns:1.2fr .8fr}
+.chair .cphoto{order:2}
+.chair .cphoto img{aspect-ratio:4/5;object-position:50% 20%}
+@media(max-width:820px){.chair{grid-template-columns:1fr}.chair .cphoto{order:0}}
+.msg{margin:0 0 18px;padding:2px 0 2px 22px;border-left:4px solid var(--amber);color:var(--ink);font-size:19px;line-height:1.7;max-width:60ch}
+.msg-p{color:var(--mute);margin:0 0 14px;max-width:62ch}
+.sign{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);max-width:62ch}
+.sign b{display:block;font:700 30px "Barlow Condensed",sans-serif;color:var(--navy);letter-spacing:.02em;line-height:1.1}
+.sign span{display:block;color:var(--mute);font-size:15.5px;margin-top:4px}
+
+.org{display:flex;flex-direction:column;align-items:center;margin-top:26px}
+.org>div:not(.org-line){background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 28px;text-align:center;width:min(100%,520px);box-shadow:0 8px 26px #0d163618}
+.org-top{border-top:5px solid var(--amber)!important}
+.org-sub{border-top:5px solid var(--navy)!important;width:min(100%,440px)!important}
+.org-tag{display:inline-block;font:700 14px "Barlow Condensed",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.org h3{font-size:30px;color:var(--navy)}
+.org p{margin:6px 0 0;color:var(--mute);line-height:1.45}.org p b{color:var(--ink)}
+.org-line{width:4px;height:36px;background:var(--amber);border-radius:2px;position:relative}
+.org-line::after{content:"";position:absolute;left:50%;bottom:-2px;transform:translateX(-50%);border:8px solid transparent;border-top:10px solid var(--amber);border-bottom:0}
+.dir>div.top{border-top-color:var(--amber)}.dir p b{color:var(--ink)}
 </style>
 </head>
 <body>
 <header class="nav"><div class="wrap">
 <a class="brand" href="#top"><svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><polygon points="20,2 36,11 36,29 20,38 4,29 4,11" fill="none" stroke="#f0a202" stroke-width="3"/><text x="20" y="25" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="15" fill="#fff">SBW</text></svg><span>SHAH <b>BINDING WIRE INDUSTRY</b></span></a>
 <button class="burger" id="bg" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-<nav class="links" id="lk"><a href="#about">About</a><a href="#ceo">CEO</a><a href="#product">Product</a><a href="#team">Directors</a><a href="#customers">Customers</a><a class="cta" href="#contact">Contact</a></nav>
+<nav class="links" id="lk"><a href="#about">About</a><a href="#chairman">Chairman</a><a href="#ceo">CEO</a><a href="#product">Product</a><a href="#team">Directors</a><a href="#customers">Customers</a><a class="cta" href="#contact">Contact</a></nav>
 </div></header>
 
 <main id="top">
@@ -169,13 +190,36 @@ footer{background:linear-gradient(#0d1636,#070c22);color:#cdd5f0}
 </div>
 </div></section>
 
+<section id="chairman" style="padding-top:0"><div class="wrap two chair">
+<div>
+<span class="eyebrow" style="color:var(--navy)">Message from our Chairman &amp; Owner</span>
+<h2>Building more than a business</h2>
+<p class="role">Chairman &amp; Owner, IA Shah Group of Companies</p>
+<p class="msg">Success is not only about the milestones we reach. It is about the opportunities we create, the institutions we build and the people we inspire along the way.</p>
+<p class="msg-p">Assalam-o-Alaikum and welcome. As Chairman and Owner of IA Shah Group of Companies, I am proud of the journey that has brought us here. My years of service as an engineer at PESCO taught me the value of discipline, responsibility and commitment to excellence, and these are the same values that guide everything we do in our group.</p>
+<p class="msg-p">Shah Binding Wire Industry is a proud company under IA Shah Group, and through it we are building a strong business presence on a simple promise: quality in every coil, innovation in the way we work, and complete satisfaction for every customer who trusts us.</p>
+<p class="msg-p">I thank our customers, partners, directors and every member of our team for their trust and hard work. Together we will keep growing with integrity, and keep delivering strength you can build on.</p>
+<div class="sign"><b>Eng. Syed Ishtiaq Ali Shah</b><span>Chairman &amp; Owner, IA Shah Group of Companies<br>Superintendent Engineer, PESCO</span></div>
+</div>
+<div class="cphoto"><img src="images/chairman-ishtiaq-ali-shah.jpg" width="900" height="1200" loading="lazy" alt="Eng. Syed Ishtiaq Ali Shah, Chairman of IA Shah Group of Companies"></div>
+</div></section>
+
+<section id="structure" style="padding-top:0"><div class="wrap">
+<h2>Our group structure</h2>
+<div class="org">
+<div class="org-top"><span class="org-tag">Parent group</span><h3>IA Shah Group of Companies</h3><p><b>Eng. Syed Ishtiaq Ali Shah</b><br>Chairman &amp; Owner</p></div>
+<div class="org-line" aria-hidden="true"></div>
+<div class="org-sub"><span class="org-tag">Company under IA Shah Group</span><h3>Shah Binding Wire Industry</h3><p><b>Syed Yawer Ali Shah</b><br>Chief Executive Officer</p></div>
+</div></div></section>
+
 <section id="ceo" style="padding-top:0"><div class="wrap two ceo">
 <div class="cphoto"><img src="images/ceo-syed-yawer-ali-shah.jpg" width="640" height="640" loading="lazy" alt="Syed Yawer Ali Shah, CEO of Shah Binding Wire Industry"></div>
 <div>
 <span class="eyebrow" style="color:var(--navy)">Meet our CEO</span>
 <h2>Syed Yawer Ali Shah</h2>
-<p class="role">Chief Executive Officer</p>
-<p class="lead">Shah Binding Wire Industry, a company of IA Shah Group, is committed to quality, strength and customer satisfaction in every coil we deliver.</p>
+<p class="role">CEO, Shah Binding Wire Industry</p>
+<p class="lead">Syed Yawer Ali Shah is the Chief Executive Officer of Shah Binding Wire Industry. The company is part of IA Shah Group of Companies, owned and chaired by Eng. Syed Ishtiaq Ali Shah.</p>
+<p class="lead">Under this leadership, we stay committed to quality, strength and customer satisfaction in every coil we deliver.</p>
 <div class="btns" style="margin-top:20px"><a class="btn p" href="https://wa.me/923153206349?text=Hello%20Shah%20Binding%20Wire%20Industry%2C%20I%20would%20like%20to%20talk%20to%20the%20team." target="_blank" rel="noopener">Talk to us</a><a class="btn s" style="color:var(--navy)" href="mailto:isyedyawer@gmail.com">Email</a></div>
 </div>
 </div></section>
@@ -208,7 +252,7 @@ footer{background:linear-gradient(#0d1636,#070c22);color:#cdd5f0}
 <section id="team"><div class="wrap">
 <h2>Board of Directors – IA Shah Group</h2>
 <div class="dir">
-<div><h3>Eng. Syed Ishtiaq Ali Shah</h3><p>Superintendent Engineer, PESCO</p></div>
+<div class="top"><h3>Eng. Syed Ishtiaq Ali Shah</h3><p><b>Chairman &amp; Owner, IA Shah Group</b><br>Superintendent Engineer, PESCO</p></div>
 <div><h3>Sajjad Ali Shah</h3><p>DG, CDA Islamabad</p></div>
 <div><h3>Eng. Jibran Ishtiaq</h3><p>NESPAK</p></div>
 <div><h3>Syed Mansoor Ali Shah</h3><p>Price Coordinator, American Shipping Line</p></div>
@@ -245,7 +289,7 @@ footer{background:linear-gradient(#0d1636,#070c22);color:#cdd5f0}
 
 <a class="wa" href="https://wa.me/923153206349?text=Hello%20Shah%20Binding%20Wire%20Industry%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-2A13 13 0 1 0 16 3zm0 2.4A10.6 10.6 0 1 1 9.9 24.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4A10.6 10.6 0 0 1 16 5.4zm-4 4.9c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.4 3.6 1.5 3.8c.2.3 2.6 4.1 6.4 5.6 3.2 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8l-.7-.4-2.3-1.1c-.3-.1-.6-.2-.8.2-.2.4-.9 1.1-1.1 1.4-.2.2-.4.3-.7.1-.4-.2-1.5-.6-2.8-1.7-1-.9-1.7-2-1.9-2.4-.2-.4 0-.6.2-.7l.5-.6c.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7l-1-2.4c-.2-.6-.5-.5-.7-.5z"/></svg></a>
 
-<footer><div class="fcols"><div><b class="fh">SHAH BINDING WIRE INDUSTRY</b><p>A company of IA Shah Group. ISO 9001:2015 certified binding wire manufacturer in Mardan, KPK.</p></div><div><b class="fh">Explore</b><a href="#about">About</a><a href="#ceo">Our CEO</a><a href="#product">Specifications</a><a href="#team">Directors</a><a href="#customers">Customers</a></div><div><b class="fh">Get in touch</b><a href="https://wa.me/923153206349" target="_blank" rel="noopener">WhatsApp 0315 3206349</a><a href="tel:+923153206349">Call 0315 3206349</a><a href="mailto:isyedyawer@gmail.com">isyedyawer@gmail.com</a><span>Gujrat Chargulli Road, Mardan</span></div></div><div class="fbar">QUALITY | STRENGTH | TRUST<small>© Shah Binding Wire Industry. Thank you for choosing us.</small></div></footer>
+<footer><div class="fcols"><div><b class="fh">SHAH BINDING WIRE INDUSTRY</b><p>A company of IA Shah Group, owned and chaired by Eng. Syed Ishtiaq Ali Shah. ISO 9001:2015 certified binding wire manufacturer in Mardan, KPK.</p></div><div><b class="fh">Explore</b><a href="#about">About</a><a href="#chairman">Our Chairman</a><a href="#ceo">Our CEO</a><a href="#product">Specifications</a><a href="#team">Directors</a><a href="#customers">Customers</a></div><div><b class="fh">Get in touch</b><a href="https://wa.me/923153206349" target="_blank" rel="noopener">WhatsApp 0315 3206349</a><a href="tel:+923153206349">Call 0315 3206349</a><a href="mailto:isyedyawer@gmail.com">isyedyawer@gmail.com</a><span>Gujrat Chargulli Road, Mardan</span></div></div><div class="fbar">QUALITY | STRENGTH | TRUST<small>© Shah Binding Wire Industry. Thank you for choosing us.</small></div></footer>
 
 <div id="toast" role="status" aria-live="polite"></div>
 <script>

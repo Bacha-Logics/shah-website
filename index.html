@@ -220,20 +220,18 @@ footer{background:linear-gradient(#0d1636,#070c22);color:#cdd5f0}
 #lb img{display:block;max-width:100%;max-height:88vh;border-radius:10px;margin:auto}
 #lb button{position:absolute;top:-14px;right:-6px;width:38px;height:38px;border-radius:50%;border:0;background:var(--amber);color:#14214f;font-size:24px;line-height:1;cursor:pointer}
 @media(prefers-reduced-motion:reduce){.gal img{transition:none}}
-.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.sr::after{display:none}
-.poster{margin:0;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px #0d163633;border:1px solid var(--line);cursor:zoom-in;background:#fff}
-.poster img{width:100%;height:auto;display:block}
-.ptap{display:none;margin:8px 0 0;font-size:14px;color:var(--mute);text-align:center}
-.ptext{margin-top:14px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
-.ptext summary{cursor:pointer;font-weight:700;color:var(--navy);padding:13px 18px;list-style:none;display:flex;justify-content:space-between;align-items:center}
-.ptext summary::-webkit-details-marker{display:none}
-.ptext summary::after{content:"+";font-size:24px;line-height:1;color:var(--amber)}
-.ptext[open] summary::after{content:"–"}
-.ptext>div{padding:0 18px 16px;max-width:78ch}
-.ptext p{margin:0 0 12px}
-.psign{padding-top:10px;border-top:1px solid var(--line);color:var(--mute)}.psign b{color:var(--navy);font-size:18px}
-@media(max-width:820px){.ptap{display:block}}
+.ceomsg{grid-template-columns:1.25fr .75fr}
+.ceomsg .cm-body{grid-column:1;grid-row:1}
+.ceo-side{grid-column:2;grid-row:1;display:flex;flex-direction:column}
+.ceo-side .cm-photo{flex:1}
+.ceo-name{background:#14214f;color:#fff;text-align:center;padding:18px;border-top:4px solid var(--amber)}
+.ceo-name b{display:block;font:700 30px "Barlow Condensed",sans-serif;line-height:1.1}
+.ceo-name span{display:block;font-weight:600}
+.cm-banner em{font-style:normal;color:var(--amber)}
+.ceo-thanks{font-weight:600;font-style:italic;color:var(--navy)}
+.ceo-pledge{font-weight:600;font-style:italic;background:color-mix(in srgb,var(--navy) 10%,transparent);padding:10px 16px;border-radius:8px}
+.ceomsg .cm-bar{align-items:center}
+@media(max-width:820px){.ceomsg{grid-template-columns:1fr}.ceomsg .cm-body,.ceo-side{grid-column:1;grid-row:auto}.ceo-side{order:-1}.ceo-side .cm-photo{flex:none;aspect-ratio:1/1}}
 </style>
 </head>
 <body>
@@ -267,18 +265,41 @@ footer{background:linear-gradient(#0d1636,#070c22);color:#cdd5f0}
 </div></section>
 
 <section id="chairman" style="padding-top:0"><div class="wrap">
-<h2 class="sr">Chairman’s Message</h2>
-<figure class="poster"><img src="images/chairman-message.jpg" width="1280" height="853" loading="lazy" alt="Chairman’s Message from Eng. Syed Ishtiaq Ali Shah, Chairman of IA Shah Group, to the customers of Shah Binding Wire Industry, Mardan"></figure>
-<p class="ptap">Tap the picture to enlarge it.</p>
-<details class="ptext"><summary>Read the message as text</summary><div><p>At IA Shah Group, we believe that lasting success is built on trust, commitment, quality and a clear vision for the future.</p><p>IA Shah Group was established in 1978 by Eng. Syed Ishtiaq Ali Shah and has since grown into a diversified business group comprising 14 companies operating across different sectors. Shah Binding Wire Industry, established in 2015, is a proud part of our group, reflecting our commitment to industrial growth, quality manufacturing and customer satisfaction.</p><p>We understand that our customers’ trust is our greatest asset. Therefore, we continuously strive to improve our manufacturing capabilities, uphold the highest standards and build long-term partnerships.</p><p>As we look towards the future, our vision remains focused on sustainable growth, innovation and creating greater opportunities for our people and the communities we serve.</p><p>Thank you for being part of our journey.</p><p class="psign"><b>Eng. Syed Ishtiaq Ali Shah</b><br>Chairman, IA Shah Group</p></div></details>
-</div></section>
+<div class="cmsg">
+<div class="cm-photo"><img src="images/chairman-ishtiaq-ali-shah.jpg" width="900" height="1200" loading="lazy" alt="Eng. Syed Ishtiaq Ali Shah, Chairman of IA Shah Group"></div>
+<div class="cm-body">
+<div class="cm-head"><b>SHAH BINDING WIRE INDUSTRY<sup class="reg">®</sup></b><span>Mardan (KPK)</span><i>A Company of IA Shah Group</i></div>
+<h2 class="cm-banner">Chairman’s Message</h2>
+<p>At IA Shah Group, we believe that lasting success is built on trust, commitment, quality and a clear vision for the future.</p>
+<p>IA Shah Group was established in 1978 by Eng. Syed Ishtiaq Ali Shah and has since grown into a diversified business group comprising 14 companies operating across different sectors. Shah Binding Wire Industry, established in 2015, is a proud part of our group, reflecting our commitment to industrial growth, quality manufacturing and customer satisfaction.</p>
+<p>We understand that our customers’ trust is our greatest asset. Therefore, we continuously strive to improve our manufacturing capabilities, uphold the highest standards and build long-term partnerships.</p>
+<p>As we look towards the future, our vision remains focused on sustainable growth, innovation and creating greater opportunities for our people and the communities we serve.</p>
+<p>Thank you for being a part of our journey.</p>
+<div class="cm-sign"><img src="images/chairman-signature.png" width="204" height="67" loading="lazy" alt="Signature of Eng. Syed Ishtiaq Ali Shah"><b>Chairman</b><span>IA Shah Group</span></div>
+</div>
+<div class="cm-bar"><div><b>IA Shah Group</b><i>Building a Stronger Pakistan</i></div><div><b>Established in 1978 by Eng. Syed Ishtiaq Ali Shah</b><i>A Group of 14 Companies</i></div></div>
+</div></div></section>
 
 <section id="ceo" style="padding-top:0"><div class="wrap">
-<h2 class="sr">Message From The CEO</h2>
-<figure class="poster"><img src="images/ceo-message.jpg" width="1280" height="853" loading="lazy" alt="Message from Syed Yawer Ali Shah, Chief Executive Officer of Shah Binding Wire Industry, Mardan"></figure>
-<p class="ptap">Tap the picture to enlarge it.</p>
-<details class="ptext"><summary>Read the message as text</summary><div><p>At Shah Binding Wire Industry, we believe that trust, quality and commitment are the foundations of every successful business relationship.</p><p>As a proud member of IA Shah Group, an organization established in 1978 by Eng. Syed Ishtiaq Ali Shah, Shah Binding Wire Industry carries forward a legacy built on dedication, integrity and excellence. Established in 2015 in Mardan, Khyber Pakhtunkhwa, our company was founded with a clear vision: to deliver reliable, high-quality binding wire products that meet the evolving needs of Pakistan’s construction and industrial sectors.</p><p>Since joining this organization, my vision has been to strengthen our operations, enhance product quality, build lasting customer relationships and expand our presence across Pakistan. We continuously strive to improve our production standards, embrace better practices and ensure that every product we deliver reflects our commitment to excellence.</p><p>I firmly believe that our success is not measured merely by the products we manufacture, but by the trust our customers place in us. Our customers, employees and business partners are the driving force behind our progress.</p><p>As we look towards the future, our commitment remains stronger than ever: to grow responsibly, create employment opportunities, contribute to Pakistan’s industrial development and become a trusted name in the binding wire industry nationwide.</p><p>Thank you for being part of our journey.</p><p>We will help you in building your dreams. Trust us, we will not break your trust.</p><p class="psign"><b>Syed Yawer Ali Shah</b><br>Chief Executive Officer, Shah Binding Wire Industry</p></div></details>
-</div></section>
+<div class="cmsg ceomsg">
+<div class="ceo-side">
+<div class="cm-photo"><img src="images/ceo-syed-yawer-ali-shah.jpg" width="640" height="640" loading="lazy" alt="Syed Yawer Ali Shah, CEO of Shah Binding Wire Industry"></div>
+<div class="ceo-name"><b>Syed Yawer Ali Shah</b><span>Chief Executive Officer</span><span>Shah Binding Wire Industry<sup class="reg">®</sup></span></div>
+</div>
+<div class="cm-body">
+<div class="cm-head"><b>Shah Binding Wire Industry<sup class="reg">®</sup></b><span>Mardan, KPK</span><i>A Company of IA Shah Group · ISO-9001 Certified</i></div>
+<h2 class="cm-banner">Message from the <em>CEO</em></h2>
+<p><strong>At Shah Binding Wire Industry, we believe that trust, quality and commitment are the foundations of every successful business relationship.</strong></p>
+<p>As a proud member of <strong>IA Shah Group</strong>, an organization established in 1978 by Eng. Syed Ishtiaq Ali Shah, Shah Binding Wire Industry carries forward a legacy built on dedication, integrity and excellence. Established in 2015 in Mardan, Khyber Pakhtunkhwa, our company was founded with a clear vision: to deliver reliable, high-quality binding wire products that meet the evolving needs of Pakistan’s construction and industrial sectors.</p>
+<p>Since joining this organization, my vision has been to strengthen our operations, enhance product quality, build lasting customer relationships and expand our presence across Pakistan. We continuously strive to improve our production standards, embrace better practices and ensure that every product we deliver reflects our commitment to excellence.</p>
+<p>I firmly believe that our success is not measured merely by the products we manufacture, but by the trust our customers place in us. Our customers, employees and business partners are the driving force behind our progress.</p>
+<p>As we look towards the future, our commitment remains stronger than ever: to grow responsibly, create employment opportunities, contribute to Pakistan’s industrial development and become a trusted name in the binding wire industry nationwide.</p>
+<p class="ceo-thanks">Thank you for being part of our journey.</p>
+<p class="ceo-pledge">We will help you in building your dreams. Trust us, we will not break your trust.</p>
+<div class="btns" style="margin-top:18px"><a class="btn p" href="https://wa.me/923153206349?text=Hello%20Shah%20Binding%20Wire%20Industry%2C%20I%20would%20like%20to%20talk%20to%20the%20team." target="_blank" rel="noopener">Talk to us</a><a class="btn s" style="color:var(--navy)" href="mailto:isyedyawer@gmail.com">Email</a></div>
+</div>
+<div class="cm-bar"><div><b>IA Shah Group</b><i>Building a Stronger Pakistan</i></div><div><b>Quality Products</b></div><div><b>Trusted Partnerships</b></div><div><b>A Stronger Tomorrow</b></div></div>
+</div></div></section>
 
 <section style="padding-top:0"><div class="wrap">
 <h2>Why Builders Choose Shah</h2>
@@ -376,7 +397,7 @@ catch(err){document.querySelectorAll('.rv').forEach(function(el){el.classList.ad
 </script>
 <script>
 (function(){var lb=document.getElementById('lb');if(!lb||!lb.showModal)return;var im=lb.querySelector('img');
-document.querySelectorAll('.gal figure,.poster').forEach(function(f){f.addEventListener('click',function(){var i=f.querySelector('img');im.src=i.src;im.alt=i.alt;lb.showModal();});});
+document.querySelectorAll('.gal figure').forEach(function(f){f.addEventListener('click',function(){var i=f.querySelector('img');im.src=i.src;im.alt=i.alt;lb.showModal();});});
 lb.addEventListener('click',function(e){if(e.target!==im)lb.close();});})();
 </script>
 </body>
